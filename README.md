@@ -1,20 +1,20 @@
 # Twiden
 
-Twiden reads, edits, converts, files and summarises your documents, and helps you study them. It works on your own phone or
+Twiden reads, edits, converts, files and summarises your documents, lists the tasks and deadlines in them, and helps you study them. It works on your own phone or
 computer, without an account. Your documents stay there. It is free.
 
-This page has the installers. The newest version is **2.2.0** (25 December 2026).
+This page has the installers. The newest version is **2.3.0** (25 December 2026).
 
 ## Which file do I need?
 
 | You have | File |
 |---|---|
-| Most Android phones | [Twiden-2.2.0-arm64-v8a.apk](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.2.0/Twiden-2.2.0-arm64-v8a.apk) (75 MB) |
-| An older Android phone (Android 7 or newer), when the first file does not install | [Twiden-2.2.0-armeabi-v7a.apk](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.2.0/Twiden-2.2.0-armeabi-v7a.apk) (42 MB) |
-| A computer with 64-bit Windows 10 or 11 | [Twiden-Setup-2.2.0.exe](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.2.0/Twiden-Setup-2.2.0.exe) (38 MB) |
-| The same, without installing | [Twiden-2.2.0-portable.zip](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.2.0/Twiden-2.2.0-portable.zip) (60 MB) |
+| Most Android phones | [Twiden-2.3.0-arm64-v8a.apk](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.3.0/Twiden-2.3.0-arm64-v8a.apk) (75 MB) |
+| An older Android phone (Android 7 or newer), when the first file does not install | [Twiden-2.3.0-armeabi-v7a.apk](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.3.0/Twiden-2.3.0-armeabi-v7a.apk) (42 MB) |
+| A computer with 64-bit Windows 10 or 11 | [Twiden-Setup-2.3.0.exe](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.3.0/Twiden-Setup-2.3.0.exe) (38 MB) |
+| The same, without installing | [Twiden-2.3.0-portable.zip](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.3.0/Twiden-2.3.0-portable.zip) (60 MB) |
 
-There is also a [file for x86_64](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.2.0/Twiden-2.2.0-x86_64.apk), for some Chromebooks and for emulators.
+There is also a [file for x86_64](https://github.com/TwijukyeDenis/twiden-downloads/raw/files-2.3.0/Twiden-2.3.0-x86_64.apk), for some Chromebooks and for emulators.
 
 ## Installing
 
